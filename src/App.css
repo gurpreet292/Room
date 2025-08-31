@@ -1,0 +1,345 @@
+/* Page background */
+body, html, #root {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+justify-content: center;
+
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.header-right {
+  display: flex;
+  justify-content: flex-end; /* pushes everything to the right */
+  gap: 10px;
+}
+
+.login-link {
+  font-weight: bold;   /* makes text bold */
+  padding: 8px 16px;   /* optional: adds spacing */
+  cursor: pointer;     /* pointer on hover */
+}
+
+
+
+.user-icon {
+  font-size: 20px;
+}
+
+/* Form box */
+.form-container {
+  background: none;
+  text-align: center;
+  margin: auto; /* center it vertically and horizontally */
+  width: 100%;
+  max-width: 350px;
+}
+
+.form-container h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.form-container p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #222;
+}
+
+/* Input with icon */
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #f5b04f;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.input-box .icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  background: none;
+  flex: 1;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #e9e9e9;
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #555;
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #555;
+}
+
+.divider:not(:empty)::before {
+  margin-right: .75em;
+}
+.divider:not(:empty)::after {
+  margin-left: .75em;
+}
+
+/* Toggle link */
+.toggle {
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+/* Centering wrapper */
+
+/* Centering wrapper */
+.page {
+  background: #f4a25f; /* Orange background */
+  height: 80vh;
+  width: 60vw;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+ flex-direction: column;
+ border-radius: 4%;
+}
+
+
+/* Card-like signup box */
+.form-container {
+  background: white;          /* white box */
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;           /* wider box */
+  min-height: 400px;          /* shorter height */
+  text-align: center;
+}
+
+/* dashboard */
+
+/* General Layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Dashboard Container */
+.dashboard {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 30px;
+  background: #fca311;
+  border-radius: 12px 12px 0 0;
+}
+
+.header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.header button {
+  background: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #fca311;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.header button:hover {
+  background: #f1f1f1;
+  transform: translateY(-2px);
+}
+
+/* Welcome Section + Form */
+.dashboard .welcome-box {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fca311;
+  color: #fff;
+}
+
+.dashboard .welcome-box h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form input, 
+form textarea, 
+form button {
+  padding: 12px 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  transition: all 0.3s ease;
+}
+
+/* Input Focus Effect */
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+/* Submit Button */
+form button {
+  background: #3498db;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* Recipes List */
+.recipe-list {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  background: #f5f6fa;
+  padding: 30px;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Recipe Card */
+.recipe-card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  padding: 20px;
+  border-radius: 14px;
+  width: 260px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.15);
+}
+
+.recipe-card h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Recipe Text */
+.recipe-card p {
+  font-size: 14px;
+  color: #666;
+  margin: 6px 0;
+}
+
+/* Action Buttons */
+.recipe-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.recipe-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* Favorite Button */
+.recipe-actions .fav-btn {
+  background: #eee;
+  color: #333;
+}
+
+.recipe-actions .fav-btn.active {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+.recipe-actions .fav-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Delete Button */
+.recipe-actions .delete-btn {
+  background: #e63946;
+  color: #fff;
+}
+
+.recipe-actions .delete-btn:hover {
+  background: #c72c3b;
+  transform: scale(1.05);
+}
+
+
+
